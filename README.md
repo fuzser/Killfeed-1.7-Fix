@@ -3,7 +3,7 @@
 An independent RimWorld 1.7 compatibility update for [Kahdeg's Killfeed](https://github.com/Kahdeg-15520487/KillFeed).
 
 - In-game title: **Killfeed - 1.7 Fix (Continued)**
-- Package ID: `kahdeg.Killfeed`
+- Package ID: `worldleader.killfeed`
 - Maintainer: **WorldLeader**
 
 ## Fix
